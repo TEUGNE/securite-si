@@ -1,0 +1,40 @@
+Prenom;Nom;Service;Site;Fonction
+Claire;Fontaine;Direction;NTE;Directrice generale
+Antoine;Mercier;Direction;NTE;Directeur technique
+Sophie;Lambert;Direction;NTE;Directrice administrative et financiere
+Julien;Roussel;Direction;ST2;Directeur des operations
+Nadia;Benali;RH;NTE;Responsable RH
+Thomas;Girard;RH;NTE;Charge de recrutement
+Emma;Chevalier;RH;NTE;Gestionnaire paie
+Hugo;Perrin;RH;ST3;Assistant RH
+Leila;Haddad;RH;ST2;Chargee de formation
+Marc;Dubois;Comptabilite;NTE;Responsable comptable
+Celine;Morel;Comptabilite;NTE;Comptable
+Yann;Le Goff;Comptabilite;NTE;Comptable fournisseurs
+Ines;Garnier;Comptabilite;NTE;Controleuse de gestion
+Paul;Faure;Comptabilite;ST2;Comptable clients
+Manon;Blanc;Comptabilite;ST3;Assistante comptable
+Lucas;Martin;Commercial;NTE;Responsable commercial
+Camille;Bernard;Commercial;NTE;Ingenieure d'affaires
+Theo;Petit;Commercial;NTE;Ingenieur d'affaires
+Sarah;Robert;Commercial;NTE;Chargee de clientele
+Maxime;Richard;Commercial;NTE;Chargee de clientele
+Lea;Durand;Commercial;ST2;Ingenieure d'affaires
+Nathan;Leroy;Commercial;ST2;Charge de clientele
+Chloe;Moreau;Commercial;ST2;Assistante commerciale
+Romain;Simon;Commercial;ST3;Ingenieur d'affaires
+Julie;Laurent;Commercial;ST3;Chargee de clientele
+Alexandre;Michel;Commercial;ST3;Charge de clientele
+Pauline;Lefebvre;Commercial;NTE;Responsable marketing
+Kevin;Garcia;Commercial;NTE;Charge de communication
+Lucas;Martin;Commercial;ST2;Ingenieur d'affaires
+Mathieu;David;Support;NTE;Responsable support
+Elodie;Bertrand;Support;NTE;Technicienne support
+Quentin;Roux;Support;NTE;Technicien support
+Amandine;Vincent;Support;NTE;Technicienne capteurs IoT
+Florian;Fournier;Support;NTE;Technicien GreenPilot
+Ophelie;Morin;Support;ST2;Technicienne terrain
+Benjamin;Girard;Support;ST2;Technicien terrain
+Marine;Andre;Support;ST3;Technicienne terrain
+Nicolas;Lefevre;Support;ST3;Technicien terrain
+Aurelie;Mercier;Support;ST3;Technicienne support
